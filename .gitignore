@@ -1,0 +1,26 @@
+# Build and dependency artifacts
+node_modules/
+dist/
+target/
+gen/
+
+# Local-only material
+.env
+.env.*
+private/
+AGENTS.md
+
+# Local cognition index; never part of the published tree
+.aoci/
+aoci.txt
+aoci.meta.txt
+aoci.code.txt
+
+# Logs
+*.log
+
+# Local dev log and archives; never part of the published tree
+log/
+
+# Security scan hook runtime state
+.mimosa/
